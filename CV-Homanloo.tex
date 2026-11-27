@@ -1,0 +1,203 @@
+\documentclass[10pt,letterpaper]{article}
+
+% ---------- Minimal packages ----------
+\usepackage[top=1.5cm,bottom=2cm,left=2cm,right=2cm]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+
+% ---------- Formatting ----------
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{noitemsep, topsep=2pt, leftmargin=*}
+
+\titleformat{\section}{\bfseries\large}{}{0pt}{}[\titlerule]
+
+% ---------- Helper commands ----------
+\newcommand{\datedentry}[2]{
+	\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lr}
+		#1 & #2
+	\end{tabular*}
+}
+
+% ---------- Document ----------
+\begin{document}
+	
+	% ---------- Header ----------
+	\begin{center}
+		{\fontsize{24}{24}\selectfont Mohammad Homanloo}
+		
+		\vspace{6pt}
+		
+		\href{mailto:Homanloom@gmail.com}{Homanloom@gmail.com} \;|\;
+		\href{https://linkedin.com/in/Homanloo}{linkedin.com/in/Homanloo} \;|\;
+		\href{https://github.com/Homanloo}{github.com/Homanloo}
+	\end{center}
+	
+	\vspace{4pt}
+	
+	% ---------- Education ----------
+	\section{Education}
+	
+	\datedentry{\textbf{\textit{Sharif University of Technology}}, Tehran, Iran}{Oct 2019 -- Feb 2024}
+	
+	B.Sc. in Chemical Engineering  
+	
+	GPA: 16.1/20
+	
+	% ---------- Experience ----------
+	\section{Experience}
+	
+	\datedentry{\textbf{\textit{Scientific Software Developer}}}{June 2025 -- Now}
+	
+	\textbf{Hatch-Up Capital}
+	
+	\begin{itemize}
+		\item Designed and implemented a company valuation system using Monte Carlo simulation to estimate potential enterprise value
+		\item Generated multiple quantitative metrics and built clear visualizations to support data-driven investment decisions
+		\item Developed a recommendation and matching engine using embedding models and cosine similarity to connect potential customers with relevant providers
+		\item Contributed to an OKR progress evaluation platform leveraging MCDM techniques and advanced weighting methods including Entropy and Gini weighting
+		\item Built an image-processing pipeline using MediaPipe to extract facial landmarks and symmetry features from user images
+		\item Implemented metric-based evaluation of facial attributes based on thresholds proposed in academic research on facial proportions
+		\item Collaborated closely within a software engineering team, resolving technical challenges and improving system reliability and code quality
+	\end{itemize}
+	
+	\vspace{6pt}
+	
+	\datedentry{\textbf{\textit{Beta Tester for Project-Oriented Course in LLM Application Development}}}{Aug 2024 -- Sep 2024}
+	
+	\textbf{Quera College}
+	
+	\begin{itemize}
+		\item Tested early versions of course content and projects, providing detailed feedback to the team
+		\item Built LLM-based applications using modern frameworks and methods such as LangChain, Chain-of-Thought (CoT), and Retrieval-Augmented Generation (RAG)
+	\end{itemize}
+	
+	% ---------- Courses ----------
+	\section{Courses and Certificates}
+	
+	\textbf{\textit{Supervised Machine Learning: Regression and Classification}} \hfill June 2023  
+	
+	\textbf{Delivered at:} Stanford University - DeepLearning.AI - Coursera  
+	
+	\textbf{Skills:} Linear Regression, Logistic Regression, Gradient Descent  
+	
+	\vspace{6pt}
+	
+	\textbf{\textit{Unsupervised Learning, Recommenders, Reinforcement Learning}} \hfill August 2023  
+	
+	\textbf{Delivered at:} Stanford University - DeepLearning.AI - Coursera  
+	
+	\textbf{Skills:} Anomaly Detection, Reinforcement Learning  
+	
+	\vspace{6pt}
+	
+	\textbf{\textit{Advanced Learning Algorithms}} \hfill August 2023  
+	
+	\textbf{Delivered at:} Stanford University - DeepLearning.AI - Coursera  
+	
+	\textbf{Skills:} Neural Networks, Tensor Flow, XGBoost  
+	
+	\vspace{6pt}
+	
+	\textbf{\textit{Task Oriented Course in Data Analysis with Python}} \hfill April 2023  
+	
+	\textbf{Delivered at:} Quera  
+	
+	\textbf{Skills:} Numpy, Pandas, Matplotlib, Data Preparation, Data Visualization, Data Analysis  
+	
+	\vspace{6pt}
+	
+	
+	%------ New page for better strucutre. Remove later. ------%
+	\newpage
+	
+	
+	\textbf{\textit{Advanced Python Programming and Object-Oriented Thinking}} \hfill June 2024  
+	
+	\textbf{Delivered at:} Quera  
+	
+	\textbf{Skills:} OOP, File Manipulation, API, GUI, Advanced Python Programming  
+	
+	\vspace{6pt}
+	
+	\textbf{\textit{Introduction to Programming with MATLAB}} \hfill April 2023  
+	
+	\textbf{Delivered at:} Vanderbilt University - Coursera  
+	
+	\textbf{Skills:} Loops, Functions, File In/Out, Matrices and Operators  
+	
+	\vspace{6pt}
+	
+	\textbf{\textit{Excel Software (Basic \& Advanced)}} \hfill October 2021  
+	
+	\textbf{Delivered at:} Kimia student-scientific group, Sharif University of Technology  
+	
+	\textbf{Skills:} Conditional formatting, Formulas, Macro, Data Analysis \& Visualization  
+	
+	% ---------- Research ----------
+	\section{Research Work}
+	
+	\begin{itemize}
+		\item \textit{\textbf{SpiralDesigner for Non-Spherical Particles: AI-Assisted Simulation of Rod-Shaped Particle Separation in Spiral Microfluidic Devices} - Work in progress.}
+	\end{itemize}
+	
+	% ---------- Projects ----------
+	\section{Projects}
+	
+	\begin{itemize}
+		\item {Developing a Web Application for Phase Equilibrium Calculations of Multi-Component Mixtures}
+		\item {Simulation and Control of 2 Connected Chemical Reactors with MATLAB and Simulink}
+		\item {Numerical Analysis and Simulation of the Cooling Process in Turbines with MATLAB}
+		\item {1D Advection-Diffusion Numerical Analysis Using Finite Difference Method (FDM) with Python}
+		\item {Hydraulic and Mechanical Design of a Distillation Column with MS Excel}
+		\item {Thermal and Mechanical Design of a Shell and Tube Heat Exchanger with MS Excel}
+		\item {Simulation of Diffusive Mass Transfer of Water with COMSOL}
+		\item {Data Analysis and Visualization of House Sales in Beijing with Python}
+		\item {Data Preparation and Analysis of the Exported Commodities of a Company with Python}
+		\item {Studying Various Machine Learning Methods for Predicting Diabetes}
+		\item {Data Analysis and Model Selection for the Titanic data set to predict survival rate}
+		\item {Numerous Numerical Analysis Mini Projects with MATLAB, Python, and MAPLE}
+	\end{itemize}
+	
+	% ---------- Achievements ----------
+	\section{Achievements}
+	
+	\begin{itemize}
+		\item Top 1\% (among 150,000 participants) in the Nationwide Entrance Exam for B.Sc. Studies
+		\item Member of Chemical and Petroleum Engineering Department Publication (\textit{Dardaneshkade})
+	\end{itemize}
+	
+	% ---------- Skills ----------
+	\section{Skills}
+	
+	\textbf{Programming:} Python (Numpy, Pandas, Matplotlib, Django, Scikit-Learn, TensorFlow), MATLAB, HTML/CSS, JavaScript, REST API, SQL, Git, Docker, Linux  
+	
+	\vspace{4pt}
+	
+	\textbf{Software:} COMSOL, Aspen HYSYS, MAPLE, MS Office, AutoCAD, FreeCAD  
+	
+	\vspace{4pt}
+	
+	\textbf{ML and Data:} Supervised and Unsupervised Learning, Neural Networks, Data Preparation, Analysis, and Visualization  
+	
+	% ---------- Hobbies ----------
+	\section{Hobbies}
+	
+	Rock climbing, writing, movies, reading, geography and maps  
+	
+	% ---------- Language ----------
+	\section{Language}
+	
+	\textbf{\textit{English}} (Proficient)  
+	
+	TOEFL iBT: 112/120  
+	
+	\vspace{4pt}
+	
+	\textbf{\textit{Persian}} (Native)
+	
+\end{document}
